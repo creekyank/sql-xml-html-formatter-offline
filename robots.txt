@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://creekyank.github.io/sql-xml-html-formatter-offline/sitemap.xml
